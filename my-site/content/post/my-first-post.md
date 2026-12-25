@@ -6,6 +6,6 @@ categories = 'Tech'
 +++
 This is the first post on this site.
 
-[![Alt text](/images/fih-wilted-rose.png)](/images/fih-wilted-rose.png)
+<img src="/images/fih-wilted-rose.png" alt="Fih">
 
 <i>Fih</i>

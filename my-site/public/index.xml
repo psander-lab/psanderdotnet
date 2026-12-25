@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Home on psander.net | a very cool website</title>
-		<link>http://localhost:1313/</link>
+		<link>http://localhost:1313/psanderdotnet/</link>
 		<description>Recent content in Home on psander.net | a very cool website</description>
 		<generator>Hugo</generator>
 		<language>en-nz</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Sat, 26 Dec 2026 10:02:28 +1300</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/psanderdotnet/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Hello, World!</title>
-				<link>http://localhost:1313/post/2026/12/26/hello-world/</link>
+				<link>http://localhost:1313/psanderdotnet/post/2026/12/26/hello-world/</link>
 				<pubDate>Sat, 26 Dec 2026 10:02:28 +1300</pubDate>
-				<guid>http://localhost:1313/post/2026/12/26/hello-world/</guid>
-				<description>&lt;p&gt;This is the first post on this site.&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/fih-wilted-rose.png&#34; alt=&#34;Fih&#34;&gt;&#xA;&lt;p&gt;&lt;i&gt;Fih&lt;/i&gt;&lt;/p&gt;</description>
+				<guid>http://localhost:1313/psanderdotnet/post/2026/12/26/hello-world/</guid>
+				<description>&lt;p&gt;This is the first post on this site.&lt;/p&gt;&#xA;&lt;img src=&#34;http://localhost:1313/psanderdotnet/images/fih-wilted-rose.png&#34; alt=&#34;Fih&#34;&gt;&#xA;&lt;p&gt;&lt;i&gt;Fih&lt;/i&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>About This Site</title>
-				<link>http://localhost:1313/about/</link>
+				<link>http://localhost:1313/psanderdotnet/about/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/about/</guid>
+				<guid>http://localhost:1313/psanderdotnet/about/</guid>
 				<description>&lt;h2&gt;Purpose&lt;/h2&gt;&#xA;This site was created in December 2026 in order for me to share my thoughts and ongoing projects that I undertake in my spare time - also as a challenge as I have never created or hosted my own site before; I have long wanted to build and host my own site but have lacked the time between a full time job and running a small business.&#xA;&lt;h2&gt;How this site was created; workflow&lt;/h2&gt;&#xA;I chose to use the &lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo Static Site Generator&lt;/a&gt; with the &lt;a href=&#34;https://xmin.yihui.org/&#34;&gt;&lt;i&gt;Xmin&lt;/i&gt; Theme&lt;/a&gt; - a minimalist theme written by Yihui Xie that rebels against the massive web bloat that we see on the internet these days - as a result the site loads within milliseconds on a modern connection and the pages take up bytes or maybe kilobytes each; this page takes up approximately ~1kb.&#xA;&lt;p&gt;I create and edit posts and pages using the terminal-based VIM text editor under CachyOS (Arch) Linux on an old Lenovo Thinkpad X220, use Github for version control and Github pages for hosting.&lt;/p&gt;</description>
 			</item>
 	</channel>

@@ -1,4 +1,4 @@
-baseurl: "https://psander-lab.github.io/psanderdotnet/"  # please update this to your actual URL
+baseurl: "https://example.org/"  # please update this to your actual URL
 locale: "en-nz"
 title: "psander.net | a very cool website"
 theme: "hugo-xmin"

@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/psanderdotnet/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
     <lastmod>2026-12-26T10:02:28+13:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/psanderdotnet/post/2026/12/26/hello-world/</loc>
+    <loc>http://localhost:1313/post/2026/12/26/hello-world/</loc>
     <lastmod>2026-12-26T10:02:28+13:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/psanderdotnet/</loc>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2026-12-26T10:02:28+13:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/psanderdotnet/post/</loc>
+    <loc>http://localhost:1313/post/</loc>
     <lastmod>2026-12-26T10:02:28+13:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/psanderdotnet/categories/tech/</loc>
+    <loc>http://localhost:1313/categories/tech/</loc>
     <lastmod>2026-12-26T10:02:28+13:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/psanderdotnet/about/</loc>
+    <loc>http://localhost:1313/about/</loc>
   </url><url>
-    <loc>http://localhost:1313/psanderdotnet/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
   </url>
 </urlset>

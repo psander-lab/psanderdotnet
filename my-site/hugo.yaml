@@ -28,6 +28,10 @@ menu:
     - name: RSS
       url: "index.xml"
 
+caches:
+  images:
+    dir: :cacheDir/images
+
 params:
   description: "A website built through Hugo and blogdown."
   footer: "&copy; [Patrick Sanders](https://psander.net) 2026 -- {Year} | [Github](https://github.com/psander-lab)"

@@ -19,24 +19,6 @@
   </url><url>
     <loc>http://localhost:1313/about/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/blogdown/</loc>
-  </url><url>
-    <loc>http://localhost:1313/categories/example/</loc>
-  </url><url>
-    <loc>http://localhost:1313/categories/hugo/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tags/markdown/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tags/mathjax/</loc>
-  </url><url>
-    <loc>http://localhost:1313/note/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tags/pandoc/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tags/rstudio/</loc>
-  </url><url>
     <loc>http://localhost:1313/tags/</loc>
-  </url><url>
-    <loc>http://localhost:1313/tags/tutorial/</loc>
   </url>
 </urlset>

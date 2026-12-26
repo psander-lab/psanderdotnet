@@ -6,6 +6,6 @@ categories = 'Tech'
 +++
 This is the first post on this site.
 
-<img src="/images/fih-wilted-rose.png" alt="Fih">
+<img src="https://media.tenor.com/FcOd4ofrMNgAAAAe/fih-wilted-rose.png" alt="fih">
 
-<i>Fih</i>
+<i>fih</i>
